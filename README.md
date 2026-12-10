@@ -12,7 +12,7 @@ The [google-trends-api](https://github.com/pat310/google-trends-api) npm package
 ## Install
 
 ```bash
-npm install github:retracn/google-trends-api-cloud
+npm install google-trends-api-cloud
 ```
 
 You need an Apify API token: create a [free Apify account](https://console.apify.com/sign-up), copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations) and set `APIFY_TOKEN`, or pass `apifyToken` in the options.
